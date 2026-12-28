@@ -1,0 +1,402 @@
+# Devisclair pt_PT translation.
+msgid ""
+msgstr ""
+"Project-Id-Version: Devisclair 1.0.1\n"
+"POT-Creation-Date: 2026-12-20 11:47+0000\n"
+"PO-Revision-Date: 2026-12-20 11:47+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_PT\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: devisclair.php:113
+msgid "New"
+msgstr "Novo"
+
+#: devisclair.php:114
+msgid "Sent"
+msgstr "Enviado"
+
+#: devisclair.php:115
+msgid "No reply"
+msgstr "Sem resposta"
+
+#: devisclair.php:116
+msgid "Won"
+msgstr "Ganho"
+
+#: devisclair.php:117
+msgid "Lost"
+msgstr "Perdido"
+
+#: devisclair.php:229
+#: devisclair.php:230
+#: devisclair.php:274
+msgid "Quotes"
+msgstr "Orçamentos"
+
+#: devisclair.php:237
+#: devisclair.php:237
+#: devisclair.php:275
+#: devisclair.php:394
+msgid "Add quote"
+msgstr "Adicionar orçamento"
+
+#: devisclair.php:238
+#: devisclair.php:238
+msgid "Settings"
+msgstr "Definições"
+
+#: devisclair.php:239
+#: devisclair.php:239
+msgid "Go Pro"
+msgstr "Passar a Pro"
+
+#: devisclair.php:287
+#, php-format
+msgid "waiting in %d stalled quote(s) with no reply"
+msgstr "à espera em %d orçamento(s) parado(s) sem resposta"
+
+#: devisclair.php:292
+msgid "open quotes"
+msgstr "orçamentos abertos"
+
+#: devisclair.php:295
+msgid "Tip:"
+msgstr "Dica:"
+
+#: devisclair.php:296
+msgid "Follow up the oldest stalled quote first — one click, template already written."
+msgstr "Faça primeiro o seguimento do orçamento parado há mais tempo: um clique, a mensagem já está escrita."
+
+#: devisclair.php:3
+msgid "Devisclair — Stalled Quote Follow-Up"
+msgstr "Devisclair — Seguimento de orçamentos parados"
+
+#: devisclair.php:301
+msgid "All"
+msgstr "Todos"
+
+#: devisclair.php:309
+msgid "Client"
+msgstr "Cliente"
+
+#: devisclair.php:310
+#: devisclair.php:407
+#: devisclair.php:749
+msgid "Subject"
+msgstr "Assunto"
+
+#: devisclair.php:311
+#: devisclair.php:409
+msgid "Amount"
+msgstr "Valor"
+
+#: devisclair.php:312
+#: devisclair.php:411
+#: devisclair.php:750
+msgid "Status"
+msgstr "Estado"
+
+#: devisclair.php:313
+msgid "Waiting"
+msgstr "À espera há"
+
+#: devisclair.php:314
+msgid "Follow up"
+msgstr "Seguimento"
+
+#: devisclair.php:320
+msgid "No quotes yet. Add your first quote, or put the request form on a page with the shortcode [quoterelance_form]."
+msgstr "Ainda não há orçamentos. Adicione o seu primeiro orçamento, ou coloque o formulário de pedidos numa página com o shortcode [quoterelance_form]."
+
+#: devisclair.php:332
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d dia"
+msgstr[1] "%d dias"
+
+#: devisclair.php:336
+#, php-format
+msgid "%d follow-up sent"
+msgid_plural "%d follow-ups sent"
+msgstr[0] "%d seguimento enviado"
+msgstr[1] "%d seguimentos enviados"
+
+#: devisclair.php:343
+msgid "Edit"
+msgstr "Editar"
+
+#: devisclair.php:351
+msgid "Export CSV"
+msgstr "Exportar CSV"
+
+#: devisclair.php:354
+msgid "Doing this by hand every week? Pro sends the follow-up sequence automatically and stops when the client replies."
+msgstr "Faz isto à mão todas as semanas? O Pro envia a sequência de seguimentos automaticamente e para assim que o cliente responde."
+
+#: devisclair.php:355
+msgid "See Pro"
+msgstr "Ver o Pro"
+
+#: devisclair.php:373
+msgid "Send email"
+msgstr "Enviar email"
+
+#: devisclair.php:380
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: devisclair.php:394
+msgid "Edit quote"
+msgstr "Editar orçamento"
+
+#: devisclair.php:4
+msgid "Track quotes, see what is stalled and how much money is waiting, and follow up in one click by email or WhatsApp. French and Portuguese templates included. Works with or without WooCommerce."
+msgstr "Registe orçamentos, veja quais estão parados e quanto dinheiro está à espera, e faça o seguimento num clique por email ou WhatsApp. Modelos em francês e português incluídos. Funciona com ou sem WooCommerce."
+
+#: devisclair.php:400
+msgid "Client name"
+msgstr "Nome do cliente"
+
+#: devisclair.php:402
+msgid "Client email"
+msgstr "Email do cliente"
+
+#: devisclair.php:404
+#: devisclair.php:650
+msgid "Phone / WhatsApp"
+msgstr "Telefone / WhatsApp"
+
+#: devisclair.php:406
+msgid "With country code, for the one-click WhatsApp follow-up."
+msgstr "Com indicativo do país, para o seguimento por WhatsApp num clique."
+
+#: devisclair.php:417
+msgid "Quote sent on"
+msgstr "Orçamento enviado em"
+
+#: devisclair.php:419
+msgid "Notes (private)"
+msgstr "Notas (privadas)"
+
+#: devisclair.php:422
+msgid "Save quote"
+msgstr "Guardar orçamento"
+
+#: devisclair.php:425
+msgid "Delete this quote?"
+msgstr "Apagar este orçamento?"
+
+#: devisclair.php:429
+msgid "Delete quote"
+msgstr "Apagar orçamento"
+
+#: devisclair.php:443
+msgid "Devisclair settings"
+msgstr "Definições do Devisclair"
+
+#: devisclair.php:448
+msgid "Business name (signature)"
+msgstr "Nome da empresa (assinatura)"
+
+#: devisclair.php:450
+msgid "From email"
+msgstr "Email de envio"
+
+#: devisclair.php:452
+msgid "Plugin language"
+msgstr "Idioma do plugin"
+
+#: devisclair.php:454
+msgid "Automatic (follow WordPress)"
+msgstr "Automático (segue o WordPress)"
+
+#: devisclair.php:459
+msgid "Language of the Devisclair screens and of the default follow-up templates. Automatic follows your WordPress site language."
+msgstr "Idioma dos ecrãs do Devisclair e dos modelos de seguimento por omissão. Automático segue o idioma do seu site WordPress."
+
+#: devisclair.php:460
+msgid "Currency symbol"
+msgstr "Símbolo da moeda"
+
+#: devisclair.php:462
+msgid "Stalled after (days)"
+msgstr "Parado após (dias)"
+
+#: devisclair.php:464
+msgid "Sent quotes with no reply older than this are highlighted as stalled."
+msgstr "Orçamentos enviados sem resposta há mais tempo do que isto são destacados como parados."
+
+#: devisclair.php:465
+msgid "Form consent text"
+msgstr "Texto de consentimento do formulário"
+
+#: devisclair.php:467
+msgid "Optional. Shown with a checkbox on the public request form."
+msgstr "Opcional. Mostrado com uma caixa de seleção no formulário público de pedidos."
+
+#: devisclair.php:468
+msgid "Uninstall"
+msgstr "Desinstalação"
+
+#: devisclair.php:470
+msgid "Delete all quotes and settings when the plugin is deleted"
+msgstr "Apagar todos os orçamentos e definições quando o plugin for apagado"
+
+#: devisclair.php:474
+msgid "Request form"
+msgstr "Formulário de pedidos"
+
+#: devisclair.php:475
+msgid "Put this shortcode on any page to receive quote requests (no WooCommerce needed):"
+msgstr "Coloque este shortcode em qualquer página para receber pedidos de orçamento (não precisa de WooCommerce):"
+
+#: devisclair.php:477
+msgid "Privacy"
+msgstr "Privacidade"
+
+#: devisclair.php:478
+msgid "Quotes are stored only on this site. Devisclair makes no external requests, has no tracking and needs no account. Follow-up emails go only to people who asked you for a quote."
+msgstr "Os orçamentos ficam guardados apenas neste site. O Devisclair não faz pedidos externos, não tem rastreio e não precisa de conta. Os emails de seguimento vão apenas para pessoas que lhe pediram um orçamento."
+
+#: devisclair.php:489
+msgid "Devisclair Pro"
+msgstr "Devisclair Pro"
+
+#: devisclair.php:490
+msgid "Built for solo tradespeople and small service businesses. The free version tracks your quotes and writes the follow-up for you. Pro is for when quotes pile up and there is no time to chase them by hand: it sends the follow-up for you — and stops the moment the client replies. One recovered job pays for years of Pro."
+msgstr "Feito para profissionais independentes e pequenas empresas de serviços. A versão gratuita regista os seus orçamentos e escreve o seguimento por si. O Pro é para quando os orçamentos se acumulam e já não há tempo para os seguir à mão: envia o seguimento por si e para assim que o cliente responde. Um único trabalho recuperado paga anos de Pro."
+
+#: devisclair.php:492
+msgid "Feature"
+msgstr "Funcionalidade"
+
+#: devisclair.php:492
+msgid "Free"
+msgstr "Grátis"
+
+#: devisclair.php:494
+msgid "Quote register, statuses, stalled dashboard, value at risk"
+msgstr "Registo de orçamentos, estados, painel de parados, valor em risco"
+
+#: devisclair.php:495
+msgid "One-click manual follow-up (email + WhatsApp), FR/PT templates"
+msgstr "Seguimento manual num clique (email + WhatsApp), modelos FR/PT"
+
+#: devisclair.php:496
+msgid "Automatic follow-up sequence (day 2 / 7 / 14), stops on reply"
+msgstr "Sequência automática de seguimentos (dia 2 / 7 / 14), para ao responder"
+
+#: devisclair.php:497
+msgid "Full template library (review request, reactivation, ES/EN)"
+msgstr "Biblioteca completa de modelos (pedido de avaliação, reativação, ES/EN)"
+
+#: devisclair.php:498
+msgid "PDF quote + accept/decline link + deposit payment link"
+msgstr "Orçamento em PDF + link aceitar/recusar + link de pagamento de sinal"
+
+#: devisclair.php:499
+msgid "Reports: win rate, value won/lost, average reply time"
+msgstr "Relatórios: taxa de ganho, valor ganho/perdido, tempo médio de resposta"
+
+#: devisclair.php:500
+msgid "Later, as you grow: team members, multi-site, custom fields, integrations (not in the launch Pro)"
+msgstr "Mais tarde, à medida que cresce: equipa, vários sites, campos personalizados, integrações (fora do Pro de lançamento)"
+
+#: devisclair.php:500
+msgid "Later"
+msgstr "Mais tarde"
+
+#: devisclair.php:503
+msgid "€39 for the first year, then €49/year — shown upfront, no surprises. 30-day refund. If you ever cancel, your quotes and the free workflow keep working."
+msgstr "39 € no primeiro ano, depois 49 €/ano, mostrado desde o início, sem surpresas. Reembolso de 30 dias. Se um dia cancelar, os seus orçamentos e o fluxo gratuito continuam a funcionar."
+
+#: devisclair.php:504
+msgid "Pro is a separate add-on, coming soon. The free version is complete for manual follow-up and stays free."
+msgstr "O Pro é um extra separado, em breve. A versão gratuita é completa para o seguimento manual e continua gratuita."
+
+#: devisclair.php:520
+#: devisclair.php:552
+#: devisclair.php:563
+#: devisclair.php:580
+#: devisclair.php:612
+msgid "Not allowed."
+msgstr "Não permitido."
+
+#: devisclair.php:547
+msgid "Quote saved."
+msgstr "Orçamento guardado."
+
+#: devisclair.php:558
+msgid "Quote deleted."
+msgstr "Orçamento apagado."
+
+#: devisclair.php:575
+msgid "Settings saved."
+msgstr "Definições guardadas."
+
+#: devisclair.php:586
+msgid "No client email on this quote."
+msgstr "Este orçamento não tem email do cliente."
+
+#: devisclair.php:605
+msgid "Follow-up sent."
+msgstr "Seguimento enviado."
+
+#: devisclair.php:607
+msgid "Email could not be sent — check your site mail setup."
+msgstr "Não foi possível enviar o email: verifique a configuração de email do seu site."
+
+#: devisclair.php:637
+msgid "Thank you — your request has been received. We will get back to you shortly."
+msgstr "Obrigado, o seu pedido foi recebido. Entraremos em contacto em breve."
+
+#: devisclair.php:646
+msgid "Your name"
+msgstr "O seu nome"
+
+#: devisclair.php:648
+msgid "Your email"
+msgstr "O seu email"
+
+#: devisclair.php:652
+msgid "What do you need a quote for?"
+msgstr "Para que precisa de um orçamento?"
+
+#: devisclair.php:654
+msgid "Details"
+msgstr "Detalhes"
+
+#: devisclair.php:659
+msgid "Request a quote"
+msgstr "Pedir orçamento"
+
+#: devisclair.php:711
+#, php-format
+msgid "New quote request: %s"
+msgstr "Novo pedido de orçamento: %s"
+
+#: devisclair.php:714
+#, php-format
+msgid "%1$s (%2$s) asked for a quote: %3$s\n\nOpen Quotes in your dashboard to reply and track the follow-up."
+msgstr "%1$s (%2$s) pediu um orçamento: %3$s\n\nAbra Orçamentos no seu painel para responder e acompanhar o seguimento."
+
+#: devisclair.php:730
+#: devisclair.php:759
+msgid "Devisclair quotes"
+msgstr "Orçamentos Devisclair"
+
+#: devisclair.php:744
+msgid "Quote requests"
+msgstr "Pedidos de orçamento"
+
+#: devisclair.php:747
+msgid "Name"
+msgstr "Nome"
+
+#: devisclair.php:748
+msgid "Phone"
+msgstr "Telefone"
